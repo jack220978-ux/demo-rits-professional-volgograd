@@ -1,0 +1,15 @@
+.windows .hero-grid,.plumbing .hero-grid{grid-template-columns:1.13fr .87fr;min-height:580px}
+.windows .hero-image:after,.plumbing .hero-image:after{background:linear-gradient(90deg,rgba(17,24,24,.92),rgba(17,24,24,.54) 52%,rgba(17,24,24,.14))}
+.hero h1{font-size:clamp(2rem,4.4vw,4.5rem);overflow-wrap:anywhere;line-height:1.05}
+.school .hero{background:var(--paper)}
+.school .intro{color:var(--ink)}
+.school .hero-grid{grid-template-columns:1fr .9fr;min-height:0;padding-block:42px}
+.school .hero-image{position:relative;inset:auto;z-index:auto;height:clamp(320px,44vw,500px);border-radius:8px 90px 8px 8px;overflow:hidden}
+.school .hero-image:after{display:none}
+.school .hero .hero-image img{object-position:center 55%}
+.school .booking{padding-block:42px}
+.gallery[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery img{aspect-ratio:4/5}
+.form-hint{font-size:.77rem;line-height:1.34}
+@media(max-width:800px){.windows .hero-grid,.plumbing .hero-grid,.school .hero-grid{grid-template-columns:1fr;min-height:0;gap:21px;padding-block:23px}.hero .intro{min-height:0;padding-block:12px}.windows .hero-image,.plumbing .hero-image{height:360px}.windows .hero-image:after,.plumbing .hero-image:after{background:linear-gradient(0deg,var(--ink),rgba(17,24,24,.65) 38%,rgba(17,24,24,.45))}.school .hero-image{height:clamp(210px,60vw,390px);border-radius:6px 50px 6px 6px}.gallery{gap:9px}}
+@media(max-width:420px){.top{gap:8px}.top .brand{min-width:0;overflow-wrap:anywhere}.top nav{flex-shrink:0}}
